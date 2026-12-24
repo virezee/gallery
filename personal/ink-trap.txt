@@ -1,0 +1,67 @@
+1:"$Sreact.fragment"
+2:"/gallery/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+9:"/gallery/_next/static/chunks/2n-d9a39bq7ve.js"
+a:"/gallery/_next/static/chunks/0p29ii-ri8a54.js"
+b:"/gallery/_next/static/chunks/24r6wmcr52w1q.js"
+c:"/gallery/_next/static/chunks/2gjhpia5_-aki.js"
+d:I[74026,["$2","$9","$a","$b","$c"],"InkTrapProvider"]
+e:I[71359,["$2","$9","$a","$b","$c"],"Header"]
+f:I[59118,["$2","$9","$a","$b","$c"],"Hero"]
+10:I[32554,["$2","$9","$a","$b","$c"],"Tester"]
+11:I[69189,["$2","$9","$a","$b","$c"],"Glyphs"]
+12:I[69224,["$2","$9","$a","$b","$c"],"Families"]
+13:I[41968,["$2","$9","$a","$b","$c"],"Contact"]
+14:I[97367,["$2"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2"],"$17"]
+1a:"MetadataBoundary"
+1b:I[97367,["$2"],"$1a"]
+1d:I[68027,["$2"],"default",1]
+:HL["/gallery/_next/static/chunks/361w87mea3yxc.css","style"]
+:HL["/gallery/_next/static/chunks/3jazbs1axj25t.css","style"]
+:HL["/gallery/_next/static/chunks/0pxb09t498n5m.css","style"]
+:HL["/gallery/_next/static/chunks/2gg1zegyg1shl.css","style"]
+:HL["/gallery/_next/static/media/034111bd5fecc463-s.p.0m75r3fswdwux.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gallery/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gallery/_next/static/media/18c7a39a3bf012cd-s.p.3wpw6uqqui0_c.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gallery/_next/static/media/30ecd8637c7896d2-s.p.2fhcga1o3fr8e.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gallery/_next/static/media/34c58fc38e31639a-s.p.1s123piy9_v1m.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gallery/_next/static/media/37118adc619b7803-s.p.3kq6k02b2ysv1.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gallery/_next/static/media/4a0b7dd978568ff2-s.p.3fofz6dws3mg0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gallery/_next/static/media/4cf231d25563e07b-s.p.2874ccu1_u7jf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gallery/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gallery/_next/static/media/61e56fd33ece1ad8-s.p.0op912u62qdhl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gallery/_next/static/media/61f9e9a9b876881d-s.p.2f8v_r0u-86a-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gallery/_next/static/media/735f397d673a2893-s.p.3-lut242jvm36.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gallery/_next/static/media/73c8302d2fdfe340-s.p.30xqm3yldpj47.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gallery/_next/static/media/9a321a2c78eff0b5-s.p.1bkzbscqrt8rl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gallery/_next/static/media/9f5be66613d9c872-s.p.27korwsf9c79u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gallery/_next/static/media/a3163e680834fbf0-s.p.09kihw1cxxru6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gallery/_next/static/media/ab56636924653a94-s.p.3cik_s2si-ft-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gallery/_next/static/media/b85baf036d8e13da-s.p.3wibhn9imfqw3.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gallery/_next/static/media/be678a1af33978cc-s.p.218jaes21j3az.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gallery/_next/static/media/cbb1b71f089ac5c8-s.p.0twlw20dvfl-2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gallery/_next/static/media/cc68f550ae21708a-s.p.3dosikwwiz7p4.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gallery/_next/static/media/cdbfc494ebb4752a-s.p.3pbuh8ruajlon.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gallery/_next/static/media/cf9a11b6772b9533-s.p.1elj1f4z6aq4a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gallery/_next/static/media/d5d24d76f75e2625-s.p.1sj2vuw194_rx.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gallery/_next/static/media/d902bc2bfdd0a4cb-s.p.1g73gv09-xcb6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gallery/_next/static/media/db545dba463279ae-s.p.1cp9-4nby68jc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gallery/_next/static/media/ded494f396ddea9f-s.p.3j3x29wbycqkn.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gallery/_next/static/media/e0a931a29160f048-s.p.3zs7wwnf5y2jy.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gallery/_next/static/media/e63a1e1e84be0eb7-s.p.20jfceqj9zyw9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gallery/_next/static/media/e63b65bb308a9351-s.p.3j3877k49yy0l.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gallery/_next/static/media/eb0019bf3bafce60-s.p.3slq8sz4zhb1g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+6:X
+8:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$Ld",null,{"children":["$","div",null,{"id":"top","className":"relative min-h-screen overflow-x-clip bg-[#F4F1EA] font-(family-name:--font-sometype-mono) leading-[normal] text-[#111111] selection:bg-[#FF4F00] selection:text-[#111111]","children":[["$","$Le",null,{}],["$","$Lf",null,{}],["$","$L10",null,{}],["$","$L11",null,{}],["$","$L12",null,{}],["$","$L13",null,{}]]}]}],[["$","script","script-0",{"src":"/gallery/_next/static/chunks/2n-d9a39bq7ve.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/gallery/_next/static/chunks/0p29ii-ri8a54.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/gallery/_next/static/chunks/24r6wmcr52w1q.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/gallery/_next/static/chunks/2gjhpia5_-aki.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+7:[["children",{"s":"ink-trap","h":512,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/gallery/_next/static/chunks/0pxb09t498n5m.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/gallery/_next/static/chunks/2gg1zegyg1shl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","div",null,{"className":"z1VJ1q_variable oag5GW_variable vc5vCa_variable","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]]}],"p":false,"v":null},"c":"$Q8"}]]
+5:[["children",{"s":"personal","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$6"},"c":"$Q7"}]]
+0:{"P":null,"c":["","personal","ink-trap"],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/gallery/_next/static/chunks/361w87mea3yxc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/gallery/_next/static/chunks/3jazbs1axj25t.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/gallery/_next/static/chunks/12zzghlqdi8c5.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"T19VSG_variable _8Li5zG_variable h-full antialiased","children":["$","body",null,{"className":"min-h-full flex flex-col","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q5"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$1d",[["$","link","0",{"rel":"stylesheet","href":"/gallery/_next/static/chunks/361w87mea3yxc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/gallery/_next/static/chunks/3jazbs1axj25t.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"gyp3wVD1Zdjghih8EGpIG"}
+6:C
+19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1e:I[27201,["$2"],"IconMark"]
+16:null
+1c:[["$","title","0",{"children":"Ink Trap | Type Designer"}],["$","meta","1",{"name":"description","content":"Generated by create next app"}],["$","link","2",{"rel":"icon","href":"/gallery/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L1e","3",{}]]
